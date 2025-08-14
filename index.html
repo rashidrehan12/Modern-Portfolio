@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio of Md Rashid - Software Developer specializing in MERN stack, web & mobile apps." />
+  <title>Rashid | Software Developer</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="https://unpkg.com/sheryjs/dist/Shery.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="assets/Images/HiFi.png" type="image/x-icon" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body>
+  <div id="main">
+
+    <!-- Animated Blobs Background -->
+    <div id="back">
+      <div class="blob-cont">
+        <div class="yellow blob"></div>
+        <div class="red blob"></div>
+        <div class="green blob"></div>
+      </div>
+      <svg>
+        <filter id="noiseFilter">
+          <feTurbulence type="fractalNoise" baseFrequency="0.6" stitchTiles="stitch" />
+          <feColorMatrix type="matrix"
+            values="1 0 0 0 0
+                    0 1 0 0 0
+                    0 0 1 0 0
+                    0 0 0 1 0" />
+          <feComposite operator="in" in2="SourceGraphic" />
+          <feBlend in="SourceGraphic" mode="screen" />
+        </filter>
+      </svg>
+    </div>
+
+    <div id="top">
+      <div id="workingarea">
+
+        <!-- Navigation -->
+        <div id="nav">
+          <div id="logo">
+            <h3>Md Rashid</h3>
+          </div>
+          <div id="links">
+            <a class="nlink" href="#AboutSec">About</a>
+            <a class="nlink" href="#EducationSec">Education</a>
+            <a class="nlink" href="#ExperienceSec">Experience</a>
+            <a class="nlink" href="#ProjectsDetailed">Projects</a>
+            <a class="nlink" href="#SkillsSec">Skills</a>
+            <a class="nlink" href="#CertificatesSec">Certificates</a>
+            <a class="nlink" href="#ContactSec">Contact</a>
+            <a class="nlink" href="assets/pdfs/__RASHID_RESUME__.pdf" download target="_blank">Resume</a>
+          </div>
+        </div>
+
+        <!-- Hero -->
+        <div id="hero">
+          <div id="heroleft">
+            <h1 class="split-text">Software</h1>
+            <h1 class="split-text">Developer <span id="hand"></span></h1>
+            <p>Hi, I'm Md Rashid.<br/>A passionate Software Developer</p>
+            <div id="icon">
+              <a href="https://www.linkedin.com/in/md-rashid-b19496216/" target="_blank"><i class="ri-linkedin-box-line"></i></a>
+              <a href="https://github.com/rashidrehan12" target="_blank"><i class="ri-github-line"></i></a>
+              <a href="https://drive.google.com/file/d/1TmlAwmX1PL0fAPEgR9FyCNv-mHsM-_53/view?usp=sharing" target="_blank"><i class="ri-file-text-line"></i></a>
+            </div>
+          </div>
+          <div id="heroright">
+            <div id="imgdiv"></div>
+          </div>
+        </div>
+
+        
+                <!-- About Section -->
+                <section id="AboutSec" class="section">
+                    <div id="About-img">
+                        <img src="assets/Images/About.jpg" alt="Md Rashid Portrait">
+                    </div>
+                    <div id="About-content">
+                        <h2>About Me</h2>
+                        <h1>Passionate Developer & Problem Solver</h1>
+                        <p class="pOne">
+                            I'm <strong>Md Rashid</strong>, a dedicated and detail-oriented full-stack developer with a strong foundation in 
+                            <strong>MERN stack</strong>, <strong>React Native</strong>, and modern web technologies.  
+                            My journey into tech began with curiosity for how applications work behind the scenes, and today I'm building scalable, interactive, and user-friendly solutions for real-world problems.
+                        </p>
+                        <p class="pTwo">
+                            Over the past few years, I've worked on projects ranging from AI-powered chatbots and marketplaces to enterprise ERP solutions. 
+                            I believe in clean code, seamless user experience, and always staying up-to-date with the latest technologies.  
+                            My approach blends creativity with functionality — ensuring every project is both beautiful and practical.
+                        </p>
+                        <p class="pThree">
+                            Beyond coding, I'm a problem solver at heart. Whether it's optimizing a backend query, designing a smooth UI, or 
+                            integrating AI features, I enjoy turning challenges into opportunities.  
+                            When I'm not working on a project, you'll find me learning new tech tools, exploring UI/UX trends, or enjoying a good cricket match.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Education Section -->
+                <section id="EducationSec" class="section">
+                    <h2>Education</h2>
+                    <div class="content-block">
+                        <h3>Technocrats Institute of Technology, Bhopal</h3>
+                        <p>B.Tech in Computer Science Engineering — CGPA: 8.33 (2020 – 2024)</p>
+                    </div>
+                </section>
+
+                <!-- Experience Section -->
+                <section id="ExperienceSec" class="section">
+                    <h2>Experience</h2>
+                    <div class="content-block">
+                        <h3>Associate Software Engineer — Valuebound Consultancy Services</h3>
+                        <p><i>Oct 2024 – Jan 2025 | Indore, Madhya Pradesh</i></p>
+                        <ul>
+                            <li>Designed and implemented REST APIs using Fastify for ERP modules.</li>
+                            <li>Developed a Next.js website, migrating data from Drupal backend.</li>
+                        </ul>
+                    </div>
+                    <div class="content-block">
+                        <h3>Associate Software Intern — Valuebound Consultancy Services</h3>
+                        <p><i>July 2024 – Oct 2024 | Indore, Madhya Pradesh</i></p>
+                        <ul>
+                            <li>Trained in Java, Python, AI/ML, Node.js, ReactJS, React Native, HTML, CSS, and JS.</li>
+                            <li>Built a multilingual LLM-powered mobile app using React Native Expo.</li>
+                            <li>Worked with Python, LLMs, and Groq APIs on AI projects.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Projects Section -->
+                <section id="ProjectsDetailed" class="section">
+                    <h2>Projects</h2>
+                    <div class="content-block">
+                        <h3>AI Chat Gemini – Real-Time Contextual Chatbot</h3>
+                        <p><i>Aug 2025</i></p>
+                        <ul>
+                            <li>Full-stack chat app with Node.js, Express, React, and Socket.IO.</li>
+                            <li>Integrated Google Gemini 2.0 Flash for context-aware responses.</li>
+                            <li><a href="https://ai-chat-gemini-rashid.vercel.app/" target="_blank">Live Demo</a></li>
+                        </ul>
+                    </div>
+                    <div class="content-block">
+                        <h3>Content Summarizer</h3>
+                        <p><i>Oct 2024</i></p>
+                        <ul>
+                            <li>Summarizes YouTube and website content using Python, LangChain, and Groq API.</li>
+                            <li>Supports multiple content types with fast, accurate summaries.</li>
+                            <li><a href="https://aimlfinalproject.streamlit.app/" target="_blank">Live Demo</a></li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Skills Section -->
+                <section id="SkillsSec" class="section">
+                    <h2>Technical Skills</h2>
+                    <div class="content-block">
+                        <p><strong>Languages:</strong> Java, Python, JavaScript, HTML5, CSS3</p>
+                        <p><strong>Frameworks & Libraries:</strong> React.js, Node.js, Express.js</p>
+                        <p><strong>Databases:</strong> MySQL, MongoDB</p>
+                        <p><strong>Tools:</strong> VS Code, Jupyter Notebook, Git, GitHub, Postman</p>
+                        <p><strong>Soft Skills:</strong> Leadership, Teamwork, Problem Solving</p>
+                    </div>
+                </section>
+
+                <!-- Certificates Section -->
+                <section id="CertificatesSec" class="section">
+                    <h2>Certificates</h2>
+                    <div class="content-block">
+                        <ul>
+                            <li>Backend Development Certification — Sheryians Coding School</li>
+                            <li>Programming in Java — NPTEL</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Contact Section -->
+                <section id="ContactSec" class="section">
+                    <h3>CONTACT</h3>
+                    <h1>Don't be shy! Hit me up! 👇🏻</h1>
+                    <div id="Cs">
+                        <div class="contact-card">
+                            <h2>Location</h2>
+                            <h3>Indore, India</h3>
+                        </div>
+                        <div class="contact-card">
+                            <h2>Email</h2>
+                            <a href="mailto:rashidrehan122000@gmail">
+                                <h3>rashidrehan122000@gmail.com</h3>
+                            </a>
+                        </div>
+                        <div class="contact-card">
+                            <h2>Phone</h2>
+                            <a href="tel:+917779845889">
+                                <h3>+91 7779845889</h3>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+               <footer>
+          <h3>Crafted with ❤️ by Md Rashid</h3>
+          <div id="ficon">
+            <a class="flink" href="https://www.linkedin.com/in/md-rashid-b19496216/" target="_blank"><i class="ri-linkedin-box-line"></i></a>
+            <a class="flink" href="https://github.com/rashidrehan12" target="_blank"><i class="ri-github-line"></i></a>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/sheryjs/dist/Shery.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
